@@ -16,8 +16,8 @@ type AppUser = {
   }[];
 };
 
-type Perms = AppUser['permissions'];
-type Perm = Perms[number];
+type Perms = AppUser["permissions"];
+type Perm = Perms[number]; // So Prems[2] will give us the exactly one object from Perms in index number 2
 
 type Names = string[];
 type Name = Names[number];
